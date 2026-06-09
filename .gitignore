@@ -27,3 +27,7 @@ results/*.jsonl
 # Personal notes
 
 FRASE DO PAPER*.txt
+
+# Local backups
+*_backup.md
+
