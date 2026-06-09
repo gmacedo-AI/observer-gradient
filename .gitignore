@@ -24,3 +24,6 @@ figures/*.png
 results/*.jsonl
 !results/runs_20260512_200501.jsonl
 !results/pre_pilot_20260511_174418.jsonl
+# Personal notes
+
+FRASE DO PAPER*.txt
