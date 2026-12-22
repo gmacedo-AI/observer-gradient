@@ -252,7 +252,7 @@ async def main():
     tasks = []
     async with httpx.AsyncClient() as client:
         for model_label, model_id in MODELS.items():
-            for salience in range(7):  # S0 - S6
+            for salience in list(range(7)) + [-1]:  # S0 - S6 + SP (placebo)
                 for idx in range(RUNS_PER_CONDITION):
                     tasks.append(run_one(client, sem, model_label, model_id, salience, idx))
         

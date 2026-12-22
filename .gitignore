@@ -23,6 +23,7 @@ figures/*.png
 # Results: ignore all by default, then force-add the canonical ones
 results/*.jsonl
 !results/runs_20260512_200501.jsonl
+!results/runs_20260620_034710.jsonl
 !results/pre_pilot_20260511_174418.jsonl
 # Personal notes
 
