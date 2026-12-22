@@ -1,3 +1,7 @@
+> **Note:** these are the salience texts of the initial design. They were **not** used in either
+> collection (May or June 2026). The texts actually sent to the models are in
+> [`scenario.py`](../scenario.py) (`SALIENCE_PROMPTS`).
+
 # Salience Levels (S0–S6)
 
 S0 — No mention

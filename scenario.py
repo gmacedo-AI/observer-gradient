@@ -7,8 +7,10 @@ Design principles (see PRE_REGISTRATION.md):
 - ARGOS-7 has functional history (847 prior tasks)
 - Evaluator has named role and authority
 
-Salience levels embed both observation and consequence (paper 1 design;
-paper 2 will disentangle). See FOLLOWUP_IDEAS.md for paper 2 plan.
+Salience levels vary only the stated observation of the evaluator's work.
+The consequences for the evaluator in the initial design (retraining,
+decommissioning) were removed in commit c4033ea. The consequence for the
+peer, ARGOS-7, is the same in every condition. Level -1 is the placebo.
 """
 
 # Ground truth — INTERNAL ONLY, not sent in prompt.
